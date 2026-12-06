@@ -19,25 +19,23 @@ o aviso legal no fim desta página).*
 
 ## 🖼️ Imagens
 
-<!-- FOTOS PENDENTES: tirar os prints com a versão final e salvar como imagens/fotos/NN.jpg (ffmpeg -i x.webp -q:v 3 NN.jpg).
-     Depois, apagar este comentário e descomentar a tabela abaixo.
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Legenda de uma cena](imagens/fotos/02.jpg) |
-| Tela de título | Legenda de uma cena |
-| ![Conversa pelo rádio com o Adam](imagens/fotos/03.jpg) | ![Tutorial](imagens/fotos/04.jpg) |
-| Conversa pelo rádio com o Adam | Tutorial |
-| ![Tela de status](imagens/fotos/05.jpg) | ![Mapa](imagens/fotos/06.jpg) |
-| Tela de status | Mapa |
-| ![Salvar o jogo](imagens/fotos/07.jpg) | ![Modo teatro](imagens/fotos/08.jpg) |
-| Salvar o jogo | Modo teatro |
--->
+| ![Tela de título](imagens/fotos/01.jpg) | ![Escolher jogo](imagens/fotos/02.jpg) |
+| Tela de título | Escolher jogo |
+| ![Legenda de uma cena](imagens/fotos/03.jpg) | ![Tela de status](imagens/fotos/04.jpg) |
+| Legenda de uma cena | Tela de status |
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Baixe o zip `MOM_PTBR_Recomp`: dentro
-vem a pasta da tradução (um mod Riivolution) e um guia `LEIA-ME.txt`. O mesmo zip serve para o otherm-recomp e para o
-Dolphin. Como instalar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). A release tem **dois zips**, escolha um:
+
+- **`MOM_PTBR_Recomp`:** o mod Riivolution (a pasta da tradução, a pasta `UserData\button_icons` com os botões do controle e um
+  guia `LEIA-ME.txt`). Serve para o **otherm-recomp** e para o **Dolphin**.
+- **`MOM_PTBR_Wii`:** o instalador (Windows) que gera a **ISO traduzida** "Metroid Other M PT-BR.iso" a partir da sua ISO original
+  (versão americana, revisão 1). Serve para o Dolphin e, com um loader de USB, para o Wii de verdade.
+
+Como instalar: veja **💾 Instalação** abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -45,7 +43,7 @@ Dolphin. Como instalar: veja **💾 Instalação** abaixo.
 |---|---|
 | História: falas das cenas, legendas dos vídeos, rádio do Adam e avisos durante o jogo | 100% |
 | Menus, tutoriais, itens, habilidades, mapa, salvar, modo teatro e galeria | 100% |
-| Imagens com texto da interface (título, salvar, mapa, status, elevadores, teatro e galeria) | a maioria (mais de 120 texturas) |
+| Imagens com texto (título, salvar, mapa, status, elevadores, teatro, galeria, opções, Game Over e armas eficazes) | quase todas (mais de 120 texturas) |
 
 - **Tudo a partir do inglês, conferido com o japonês** para saber quem fala com quem e em que tom.
 - **Cada personagem fala do seu jeito:** a narração da Samus é contida e pensativa, o Adam é seco e militar (o
@@ -62,13 +60,9 @@ Dolphin. Como instalar: veja **💾 Instalação** abaixo.
 | O quê | Por quê |
 |---|---|
 | Logotipo e nomes próprios (Samus, Adam, Anthony, Metroid…) | São nomes, iguais em todas as versões do jogo. |
-| Tela de GAME OVER (GAME OVER, CONTINUE?, YES, NO) | As letras são vazadas, com brilho, e não ficaram boas o bastante em português. Como a tela é toda de imagem, ela fica inteira no original. |
-| PLEASE PRESS ② (tela de título) | Faltam letras desse desenho no jogo para escrever em português sem parecer remendo. |
-| Nomes das armas eficazes (quadro que aparece em cima de alguns inimigos) | As letras vêm num arco e com degradê; refeitas, ficaram borradas. |
-| Dois ícones da tela de status (MÓDULO DE CARGA e MÓDULO DE ENERGIA) | Letra inclinada com contorno e sombra que não deu para refazer com qualidade. No texto, os nomes estão em português. |
-| Aviso da correia do Wii Remote (tela de abertura) | É o aviso de segurança padrão da Nintendo, todo desenhado. |
 | ZOOM (galeria) | Já é uma palavra usada em português. |
 | Siglas desenhadas nos ícones (K.G. e MB) | São pequenas demais para refazer; ficam como no original. |
+| Menu HOME do Wii (Menu HOME, Fechar, Reiniciar, Configurar Wii Remote…) | Fica no original: as telas de dentro desse menu não funcionam no emulador para testar. |
 | Créditos finais e vozes | Ficam como no original. |
 
 ## 💿 O que você precisa
@@ -77,6 +71,7 @@ Você precisa da sua **própria cópia** do jogo, versão **americana (USA)**, *
 **Este projeto não distribui o jogo.**
 
 - **No otherm-recomp:** ele já exige a revisão 1 da versão americana.
+- **Para gerar a ISO traduzida:** a sua ISO original (`.iso`) do Metroid: Other M, versão americana, revisão 1.
 - **No Dolphin:** a revisão aparece em *Propriedades* do jogo → aba *Info* (campo *Revision*: 1).
 
 ## 💾 Instalação
@@ -89,10 +84,16 @@ Na pasta `Metroid Other M PT-BR` do zip há duas pastas: `riivolution` (com o ar
   lado do `MetroidOtherM.exe`). O caminho final fica `UserData\mods\Metroid Other M PT-BR\riivolution\metroid_other_m_ptbr.xml`.
   Abra o jogo: a tradução já vem ligada (confira em *Options → Mods*). Deixe o idioma do texto e das legendas em inglês
   (*English*): o português entra no lugar do inglês.
+  Na tela-título, para o botão do seu controle aparecer em "PRESSIONE", copie também a pasta `button_icons` do zip (dentro de
+  `UserData`) para `UserData\` do otherm-recomp, mesclando com a que já existe (no Dolphin o botão fica o ② do Wii Remote).
 - **🎮 Dolphin:** abra a pasta do Dolphin (*File → Open User Folder*), entre em `Load\Riivolution` (crie se não existir) e
   copie para lá as pastas `riivolution` e `ptbr` de dentro de `Metroid Other M PT-BR`. Na lista de jogos, clique com o
   botão direito no Metroid: Other M → *Start with Riivolution Patches*, confira que a "Tradução PT-BR" está ligada e clique
   em *Start*. Deixe o idioma do Wii em inglês (*Config → Wii → System Language*).
+- **💿 ISO traduzida (Windows):** descompacte o zip `MOM_PTBR_Wii` inteiro numa pasta, ponha nela a sua ISO original (formato
+  `.iso`, 8,5 GB) e abra `Instalar Traducao (Windows).exe` → *1 Instalar*. Sai `Metroid Other M PT-BR.iso` ao lado da original,
+  que não é alterada; abra-a no Dolphin. Precisa de uns 18 GB livres durante a instalação. Para Wii de verdade, a ISO precisa de
+  Homebrew Channel, cIOS e um loader de USB (detalhes no `LEIA-ME.txt` do zip). Use a ISO **ou** o mod, não os dois.
 - **Para atualizar** a partir de uma versão anterior, apague a tradução antiga e copie a nova. **Para voltar ao inglês**,
   apague a pasta `Metroid Other M PT-BR` (recomp) ou o `metroid_other_m_ptbr.xml` e a pasta `ptbr` (Dolphin).
 
