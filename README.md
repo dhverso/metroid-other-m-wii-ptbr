@@ -70,7 +70,7 @@ Como instalar: veja **💾 Instalação** abaixo.
 Você precisa da sua **própria cópia** do jogo, versão **americana (USA)**, **revisão 1** (ID do jogo `R3OE01`).
 **Este projeto não distribui o jogo.**
 
-- **No otherm-recomp:** ele já exige a revisão 1 da versão americana.
+- **No otherm-recomp:** a mesma versão americana, revisão 1. A tradução foi testada no **otherm-recomp 1.0.7**.
 - **Para gerar a ISO traduzida:** a sua ISO original (`.iso`) do Metroid: Other M, versão americana, revisão 1.
 - **No Dolphin:** a revisão aparece em *Propriedades* do jogo → aba *Info* (campo *Revision*: 1).
 
@@ -84,8 +84,10 @@ Na pasta `Metroid Other M PT-BR` do zip há duas pastas: `riivolution` (com o ar
   lado do `MetroidOtherM.exe`). O caminho final fica `UserData\mods\Metroid Other M PT-BR\riivolution\metroid_other_m_ptbr.xml`.
   Abra o jogo: a tradução já vem ligada (confira em *Options → Mods*). Deixe o idioma do texto e das legendas em inglês
   (*English*): o português entra no lugar do inglês.
-  Na tela-título, para o botão do seu controle aparecer em "PRESSIONE", copie também a pasta `button_icons` do zip (dentro de
-  `UserData`) para `UserData\` do otherm-recomp, mesclando com a que já existe (no Dolphin o botão fica o ② do Wii Remote).
+  Para o botão do seu controle aparecer em "PRESSIONE", na tela-título: abra o jogo uma vez, entre nele até a tela-título e feche.
+  Depois copie a pasta `button_icons` do zip (dentro de `UserData`) para `UserData\` do otherm-recomp, mesclando com a que já
+  existe. Vale para controle Xbox, PlayStation e Nintendo com os botões padrão; no teclado aparece o botão do Wii.
+  No Dolphin o botão fica o ② do Wii Remote.
 - **🎮 Dolphin:** abra a pasta do Dolphin (*File → Open User Folder*), entre em `Load\Riivolution` (crie se não existir) e
   copie para lá as pastas `riivolution` e `ptbr` de dentro de `Metroid Other M PT-BR`. Na lista de jogos, clique com o
   botão direito no Metroid: Other M → *Start with Riivolution Patches*, confira que a "Tradução PT-BR" está ligada e clique
@@ -94,7 +96,8 @@ Na pasta `Metroid Other M PT-BR` do zip há duas pastas: `riivolution` (com o ar
   `.iso`, 8,5 GB) e abra `Instalar Traducao (Windows).exe` (no Linux: `./instalar-traducao-linux`) → *1 Instalar*. Sai `Metroid Other M PT-BR.iso` ao lado da original,
   que não é alterada; abra-a no Dolphin. Precisa de uns 18 GB livres durante a instalação. Para Wii de verdade, a ISO precisa de
   Homebrew Channel, cIOS e um loader de USB (detalhes no `LEIA-ME.txt` do zip). Use a ISO **ou** o mod, não os dois.
-- **Para atualizar** a partir de uma versão anterior, apague a tradução antiga e copie a nova. **Para voltar ao inglês**,
+- **Para atualizar** a partir de uma versão anterior, apague a tradução antiga e copie a nova. Na **ISO**, rode o instalador novo
+  na pasta da sua ISO original: ele troca a ISO traduzida antiga pela nova. **Para voltar ao inglês**,
   apague a pasta `Metroid Other M PT-BR` (recomp) ou o `metroid_other_m_ptbr.xml` e a pasta `ptbr` (Dolphin).
 
 Saves do jogo em inglês funcionam normalmente.
@@ -111,6 +114,7 @@ Saves do jogo em inglês funcionam normalmente.
 |---|---|
 | Continua tudo em inglês (recomp) | A pasta não está no lugar certo: o caminho tem de ser `UserData\mods\Metroid Other M PT-BR\riivolution\...`, sem uma pasta a mais no meio. Confira também em *Options → Mods* se a tradução está ligada. |
 | Continua tudo em inglês (Dolphin) | O jogo foi aberto pelo duplo clique normal: use *Start with Riivolution Patches*. Confira se o xml está em `Load\Riivolution\riivolution\`. |
+| A tela-título mostra o botão do Wii em vez do botão do controle (recomp) | O recomp refez a pasta dos botões, depois de uma atualização dele ou de uma troca de botões nas opções. Abra o jogo uma vez, entre nele até a tela-título, feche e copie de novo a pasta `button_icons` do zip para `UserData\`. Vale para controle Xbox, PlayStation e Nintendo com os botões padrão; no teclado aparece o botão do Wii. |
 | Aparece francês ou espanhol | O idioma do jogo (recomp) ou do Wii (Dolphin) não está em inglês. |
 | O jogo não é o americano | A tradução é para a versão **USA** (ID `R3OE01`). |
 | Textos misturados depois de atualizar | Você carregou um *save state* feito com a versão anterior. Feche o jogo, abra de novo e continue pelo save normal. |
