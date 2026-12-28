@@ -1,4 +1,4 @@
-![Metroid: Other M — Tradução PT-BR](imagens/banner.png)
+![Metroid: Other M — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🚀 Metroid: Other M — Tradução PT-BR
 
@@ -32,7 +32,7 @@ o aviso legal no fim desta página).*
 
 - **`MOM_PTBR_Recomp`:** o mod Riivolution (a pasta da tradução, a pasta `UserData\button_icons` com os botões do controle e um
   guia `LEIA-ME.txt`). Serve para o **otherm-recomp** e para o **Dolphin**.
-- **`MOM_PTBR_Wii`:** o instalador (Windows e Linux) que gera a **ISO traduzida** "Metroid Other M PT-BR.iso" a partir da sua ISO original
+- **`MOM_PTBR_Wii`:** o programa (Windows, Linux e Steam Deck) que gera a **ISO traduzida** "Metroid Other M PT-BR.iso" a partir da sua ISO original
   (versão americana, revisão 1). Serve para o Dolphin e, com um loader de USB, para o Wii de verdade.
 
 Como instalar: veja **💾 Instalação** abaixo.
@@ -93,10 +93,10 @@ Na pasta `Metroid Other M PT-BR` do zip há duas pastas: `riivolution` (com o ar
   botão direito no Metroid: Other M → *Start with Riivolution Patches*, confira que a "Tradução PT-BR" está ligada e clique
   em *Start*. Deixe o idioma do Wii em inglês (*Config → Wii → System Language*).
 - **💿 ISO traduzida (Windows e Linux):** descompacte o zip `MOM_PTBR_Wii` inteiro numa pasta, ponha nela a sua ISO original (formato
-  `.iso`, 8,5 GB) e abra `Instalar Traducao (Windows).exe` (no Linux: `./instalar-traducao-linux`) → *1 Instalar*. Sai `Metroid Other M PT-BR.iso` ao lado da original,
+  `.iso`, 8,5 GB), abra `Instalar (Windows).bat` (no Linux e no Steam Deck: `instalar (Linux).sh`) e escolha a opção *1*. Sai `Metroid Other M PT-BR.iso` ao lado da original,
   que não é alterada; abra-a no Dolphin. Precisa de uns 18 GB livres durante a instalação. Para Wii de verdade, a ISO precisa de
   Homebrew Channel, cIOS e um loader de USB (detalhes no `LEIA-ME.txt` do zip). Use a ISO **ou** o mod, não os dois.
-- **Para atualizar** a partir de uma versão anterior, apague a tradução antiga e copie a nova. Na **ISO**, rode o instalador novo
+- **Para atualizar** a partir de uma versão anterior, apague a tradução antiga e copie a nova. Na **ISO**, rode o programa novo
   na pasta da sua ISO original: ele troca a ISO traduzida antiga pela nova. **Para voltar ao inglês**,
   apague a pasta `Metroid Other M PT-BR` (recomp) ou o `metroid_other_m_ptbr.xml` e a pasta `ptbr` (Dolphin).
 
