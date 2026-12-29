@@ -25,6 +25,8 @@ o aviso legal no fim desta página).*
 | Tela de título | Escolher jogo |
 | ![Legenda de uma cena](imagens/fotos/03.jpg) | ![Tela de status](imagens/fotos/04.jpg) |
 | Legenda de uma cena | Tela de status |
+| ![Resumo da história](imagens/fotos/11.jpg) | ![Mapa](imagens/fotos/12.jpg) |
+| Resumo da história | Mapa |
 
 ## 📥 Download
 
