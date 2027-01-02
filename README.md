@@ -12,7 +12,7 @@ Tradução de fã do **Metroid: Other M** (Wii, versão americana).
 **Tradução completa para o português do Brasil**, com a história, as legendas das cenas e dos vídeos, os menus, os
 tutoriais e a maioria das imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Nintendo ou a TECMO/Team NINJA (veja
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Nintendo ou a TECMO/Team NINJA (veja
 o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -136,7 +136,7 @@ caber na tela e testado no jogo. Se achar uma frase estranha, abra uma [issue](.
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Nintendo, a TECMO/Team NINJA ou qualquer outra empresa envolvida no jogo. O
   projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Metroid: Other M* e todos os nomes, marcas e personagens pertencem aos seus donos (© 2010 Nintendo, codesenvolvido por
